@@ -1,0 +1,7 @@
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+playwright
+beautifulsoup4
+python-dotenv
